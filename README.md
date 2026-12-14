@@ -16,6 +16,44 @@ Figures for the [NFL Big Data Bowl 2027 University Track](https://github.com/AWE
 | 8 | `fig8-incremental.png` | Incremental value |
 | 9 | `fig9-transfer-map.png` | Transfer map |
 
+## Preview
+
+### Figure 1 — Coverage gap in the tracking/combine data
+
+![Figure 1: Coverage gap in the tracking/combine data](fig1-coverage-gap.png)
+
+### Figure 2 — Two instruments / measurement views
+
+![Figure 2: Two instruments / measurement views](fig2-two-instruments.png)
+
+### Figure 3 — Signal attenuation across samples
+
+![Figure 3: Signal attenuation across samples](fig3-attenuation.png)
+
+### Figure 4 — Main relation of interest
+
+![Figure 4: Main relation of interest](fig4-main-relation.png)
+
+### Figure 5 — Five traits breakdown
+
+![Figure 5: Five traits breakdown](fig5-five-traits.png)
+
+### Figure 6 — Decision inches analysis
+
+![Figure 6: Decision inches analysis](fig6-decision-inches.png)
+
+### Figure 7 — Catches distribution
+
+![Figure 7: Catches distribution](fig7-catches.png)
+
+### Figure 8 — Incremental value
+
+![Figure 8: Incremental value](fig8-incremental.png)
+
+### Figure 9 — Transfer map
+
+![Figure 9: Transfer map](fig9-transfer-map.png)
+
 See the main repository for the full method, code, and writeup.
 
 ## License
