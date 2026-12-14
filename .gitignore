@@ -1,0 +1,13 @@
+# Figures (fig*.png) are this repo's deliverables -- do not ignore *.png.
+# Python (figure-generation scratch)
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*~
