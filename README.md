@@ -1,5 +1,9 @@
 # NFL BDB 2027 — Writeup Figures
 
+<p align="center">
+  <img src="https://aka.doubaocdn.com/s/bqPZnV0tvH" width="100%" alt="悬浮的图表玻璃面板：细网格与一条上升曲线">
+</p>
+
 Figures for the [NFL Big Data Bowl 2027 University Track](https://github.com/AWEsome639/nfl-bdb-2027-university-track) writeup: predicting regular-season performance from combine/testing-camp data.
 
 ## Figures
