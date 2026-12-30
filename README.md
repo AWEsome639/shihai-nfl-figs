@@ -64,6 +64,22 @@ Figures for the [NFL Big Data Bowl 2027 University Track](https://github.com/AWE
 
 ![Figure 9: Transfer map](fig9-transfer-map.png)
 
+## How to read the nine figures
+
+Read them as three groups, not one by one:
+
+1. **Where the data is thin** — figures 1–3 (coverage gap, two instruments, attenuation) set the limits before any number appears.
+2. **The relation itself** — figures 4–6 (main relation, five traits, decision inches) show what the signal can carry.
+3. **What is left over** — figures 7–9 (catches, incremental value, transfer map) ask how much is added once the obvious is taken out.
+
+Out of order, figure 9 reads stronger than figure 3 allows. The nine plates are a sequence, not a menu.
+
+<p align="center">
+  <img src="https://aka.doubaocdn.com/s/WKTK6mUTrr" width="100%" alt="一条极细电蓝基线上等距立着九枚极薄的半透明玻璃方片，每枚刻着不同的极细线痕，最右一枚边缘透出薄荷绿">
+</p>
+
+<p align="center"><i>Nine plates, one baseline. The link is a 30-day signed ticket and will need replacing at expiry.</i></p>
+
 See the main repository for the full method, code, and writeup.
 
 ## License
